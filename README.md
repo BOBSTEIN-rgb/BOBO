@@ -1,0 +1,2 @@
+# BOBO
+praca na inf
